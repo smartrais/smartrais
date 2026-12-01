@@ -82,9 +82,9 @@
     </div>
     <section class="wrap section columns" id="contact" aria-labelledby="contact-title">
       <div><h2 id="contact-title">Contact</h2></div>
-      <div><p>Based in Qatif, Saudi Arabia.</p><a class="button" href="mailto:Nizar.tahri.tn@gmail.com">Email Nizar <span aria-hidden="true">↗</span></a></div>
+      <div><p>Based in Qatif, Saudi Arabia.Mobile :00966533402057</p><a class="button" href="mailto:Nizar.tahri.tn@gmail.com">Email Nizar <span aria-hidden="true">↗</span></a></div>
     </section>
   </main>
-  <footer><div class="wrap">Nizar Tahri · Industrial R&amp;D Portfolio</div></footer>
+  <footer><div class="wrap">Dr Nizar Tahri · Industrial R&amp;D Portfolio</div></footer>
 </body>
 </html>
