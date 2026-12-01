@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Nizar Tahri, electrical engineer and R&D specialist in industrial inspection, embedded systems and IoT.">
+  <meta name="description" content="Dr Nizar Tahri, electrical engineer and R&D specialist in industrial inspection, embedded systems and IoT.">
   <title>Nizar Tahri | Industrial R&D Portfolio</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
@@ -25,7 +25,7 @@
       <div class="wrap hero-inner">
         <div>
           <p class="eyebrow">Electrical engineering · Industrial R&D</p>
-          <h1 id="name">Nizar Tahri<span>.</span></h1>
+          <h1 id="name">Dr Nizar Tahri<span>.</span></h1>
           <p class="lead">I design and prototype tools for industrial inspection, from radiation monitoring instruments to embedded and IoT systems.</p>
           <p class="location">R&D Specialist at Advanced Inspection Services · Qatif, Saudi Arabia</p>
           <a class="button" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
