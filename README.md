@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Nizar Tahri, electrical engineer and R&D specialist in industrial inspection, embedded systems and IoT.">
-  <title>Nizar Tahri | Industrial R&D Portfolio</title>
+  <title>Dr Nizar Tahri | Industrial R&D Portfolio</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -82,9 +82,9 @@
     </div>
     <section class="wrap section columns" id="contact" aria-labelledby="contact-title">
       <div><h2 id="contact-title">Contact</h2></div>
-      <div><p>Based in Qatif, Saudi Arabia.</p><a class="button" href="mailto:Nizar.tahri.tn@gmail.com">Email Nizar <span aria-hidden="true">↗</span></a></div>
+      <div><p>Based in Qatif, Saudi Arabia.mobile : 0533402057</p><a class="button" href="mailto:Nizar.tahri.tn@gmail.com">Email Nizar <span aria-hidden="true">↗</span></a></div>
     </section>
   </main>
-  <footer><div class="wrap">Nizar Tahri · Industrial R&amp;D Portfolio</div></footer>
+  <footer><div class="wrap">Dr Nizar Tahri · Industrial R&amp;D Portfolio</div></footer>
 </body>
 </html>
